@@ -12,3 +12,5 @@ Para empezar la propia página Web de Chatarra-Estudio.
 * Logos de Chatarra Estudio
 * Proyecto multiverso, por fases. Primero una sala de exposición virtual)
 
+![La Pi de Cyclo Pi](https://avatars.githubusercontent.com/u/45769014?s=200&v=4)
+
