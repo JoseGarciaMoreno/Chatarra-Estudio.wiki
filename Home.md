@@ -14,7 +14,6 @@ Para empezar la propia página Web de Chatarra-Estudio.
 
 ![La Pi de Cyclo Pi](https://avatars.githubusercontent.com/u/45769014?s=200&v=4)
 
-[Chatarra-Estudio](https://josegarciamoreno.github.io/Chatarra-Estudio/)
 
 
 
