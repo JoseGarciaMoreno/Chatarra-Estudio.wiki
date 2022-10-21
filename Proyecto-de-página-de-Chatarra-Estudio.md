@@ -5,8 +5,12 @@ Aquí se van a planificar los proyectos más chatarreros del mundo.
 
 Para empezar la propia página Web de Chatarra-Estudio se necesita un buen logo de Chatarra Estudio o mejor una buena identidad corporativa.
 
+### Plan de acción del logo de la página:
+* Probar con las piezas de los soportes de Jack.
+
 ### Plan de acción de la página: Reciclar a saco.
 * Retomar edición de video con Blender.
+* Página reproductor de video.
 * Videos de archivo sin publicar.
 * Video televisor de Carlos , gravar tele funcionando.
 * Proyecto multiverso, por fases. Primero una sala de exposición virtual. En las futuras fases, introducir VR realidad virtual.
