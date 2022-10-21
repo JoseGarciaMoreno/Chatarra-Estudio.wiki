@@ -8,7 +8,13 @@ Aquí se van a planificar los proyectos más chatarreros del mundo.
 * Video televisor de Carlos , gravar tele funcionando.
 * Proyecto plantillas funcionales para Game Jam
 * Proyecto multiverso, por fases. Primero una sala de exposición virtual. En las futuras fases, introducir VR realidad virtual. Posponer hasta solucionar los problemas de la plantilla del Show Room.
+----------------------------------------------------------------
 
+## Proyecto plantilla básica 2D según tutorial
+
+Plantilla de juego con Godot Engine 
+### Plan de acción plantilla básica 2D:
+* Buscar tutorial de la página.
 
 ## Proyecto chatarrero de página: logo Chatarra Estudio
 
