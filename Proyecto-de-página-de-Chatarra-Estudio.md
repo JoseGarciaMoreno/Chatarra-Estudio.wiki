@@ -14,11 +14,9 @@ Para empezar la propia página Web de Chatarra-Estudio se necesita un buen logo 
 
 ### Plan de acción del logo de la página:
 * Probar con las piezas de los soportes de Jack.
+* Provisionalmente se introduce en la plan la edición de la presentación de  Chatarra Estudio.
 
 ![Más chatarra](https://raw.githubusercontent.com/JoseGarciaMoreno/Chatarra-Estudio/main/imagen/chatarra350x350.png)
-
-
-![La Pi de Cyclo Pi](https://avatars.githubusercontent.com/u/45769014?s=200&v=4)
 
 
 
