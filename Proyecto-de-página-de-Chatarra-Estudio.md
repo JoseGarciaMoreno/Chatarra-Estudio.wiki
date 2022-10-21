@@ -1,15 +1,14 @@
 Estos son los proyectos más chatarreros del mundo. Welcome to the Chatarra-Estudio wiki!
 Aquí se van a planificar los proyectos más chatarreros del mundo. 
 
-## Proyecto chatarrero de página
+## Proyecto chatarrero de página: logo Chatarra Estudio
 
-Para empezar la propia página Web de Chatarra-Estudio.
+Para empezar la propia página Web de Chatarra-Estudio se necesita un buen logo de Chatarra Estudio o mejor una buena identidad corporativa.
 
 ### Plan de acción de la página: Reciclar a saco.
 * Retomar edición de video con Blender.
 * Videos de archivo sin publicar.
 * Video televisor de Carlos , gravar tele funcionando.
-* Logos de Chatarra Estudio
 * Proyecto multiverso, por fases. Primero una sala de exposición virtual. En las futuras fases, introducir VR realidad virtual.
 
 ![La Pi de Cyclo Pi](https://avatars.githubusercontent.com/u/45769014?s=200&v=4)
