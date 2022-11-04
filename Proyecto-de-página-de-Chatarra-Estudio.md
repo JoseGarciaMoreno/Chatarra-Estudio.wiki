@@ -14,7 +14,9 @@ Aquí se van a planificar los proyectos más chatarreros del mundo.
 
 Plantilla de juego con Godot Engine 
 ### Plan de acción plantilla básica 2D:
-* Buscar tutorial de la página.
+* Tutorial: https://docs.godotengine.org/en/stable/getting_started/first_2d_game/index.html
+* Proyecto editable: https://github.com/JoseGarciaMoreno/Calamar
+* El juego: https://cyclopistudio.github.io/CyloPi-Studio-Web/desarrollo20M71/landing/calamar/juegazocalamar0.html
 
 ## Proyecto chatarrero de página: logo Chatarra Estudio
 
