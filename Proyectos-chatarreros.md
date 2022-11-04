@@ -8,6 +8,6 @@
 ## Proyecto juego para Murcia Game Jam 2022
 
 ### Murcia Game Jam 2022: History of Fire
-* Mjam 2022: 
+* Mjam 2022: https://itch.io/jam/mjam22
 * Proyecto editable: https://github.com/JoseGarciaMoreno/Mjam22 
-* El juego presentado: https://cyclopistudio.github.io/CyloPi-Studio-Web/desarrollo20M71/landing/calamar/juegazocalamar0.html
+* El juego presentado: https://josegar.itch.io/history-of-fire
