@@ -10,6 +10,10 @@ Aquí se van a planificar los proyectos más chatarreros del mundo.
 * Proyecto multiverso, por fases. Primero una sala de exposición virtual. En las futuras fases, introducir VR realidad virtual. Posponer hasta solucionar los problemas de la plantilla del Show Room.
 ----------------------------------------------------------------
 
+## Página de Proyectos Chatarreros
+https://github.com/JoseGarciaMoreno/Chatarra-Estudio/wiki/Proyectos-chatarreros
+----------------------------------------------------------------
+
 ## Proyecto chatarrero de página: logo Chatarra Estudio
 
 Para empezar la propia página Web de Chatarra-Estudio se necesita un buen logo de Chatarra Estudio o mejor una buena identidad corporativa.
@@ -20,7 +24,3 @@ Para empezar la propia página Web de Chatarra-Estudio se necesita un buen logo 
 * Provisionalmente se introduce en la plan la edición de la presentación de  Chatarra Estudio.
 
 ![Más chatarra](https://raw.githubusercontent.com/JoseGarciaMoreno/Chatarra-Estudio/main/imagen/chatarra350x350.png)
-----------------------------------------------------------------
-
-## Página de Proyectos Chatarreros
-https://github.com/JoseGarciaMoreno/Chatarra-Estudio/wiki/Proyectos-chatarreros
