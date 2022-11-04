@@ -11,6 +11,7 @@ Aquí se van a planificar los proyectos más chatarreros del mundo.
 ----------------------------------------------------------------
 
 ## Página de Proyectos Chatarreros
+
 https://github.com/JoseGarciaMoreno/Chatarra-Estudio/wiki/Proyectos-chatarreros
 ----------------------------------------------------------------
 
