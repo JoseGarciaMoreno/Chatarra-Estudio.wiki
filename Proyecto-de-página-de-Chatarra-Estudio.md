@@ -20,7 +20,7 @@ Para empezar la propia página Web de Chatarra-Estudio se necesita un buen logo 
 * Provisionalmente se introduce en la plan la edición de la presentación de  Chatarra Estudio.
 
 ![Más chatarra](https://raw.githubusercontent.com/JoseGarciaMoreno/Chatarra-Estudio/main/imagen/chatarra350x350.png)
+----------------------------------------------------------------
 
-
-
-
+## Página de Proyectos Chatarreros
+https://github.com/JoseGarciaMoreno/Chatarra-Estudio/wiki/Proyectos-chatarreros
