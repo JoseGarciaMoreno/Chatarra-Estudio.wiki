@@ -1,4 +1,5 @@
 Welcome to the Chatarra-Estudio wiki!
+
 ----------------------------------------------------------------
 
 ## Página de Proyectos Chatarreros
