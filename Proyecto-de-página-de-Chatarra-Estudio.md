@@ -10,21 +10,6 @@ Aquí se van a planificar los proyectos más chatarreros del mundo.
 * Proyecto multiverso, por fases. Primero una sala de exposición virtual. En las futuras fases, introducir VR realidad virtual. Posponer hasta solucionar los problemas de la plantilla del Show Room.
 ----------------------------------------------------------------
 
-## Proyecto plantilla básica 2D según tutorial
-
-### Plantilla básica 2D de juego con Godot Engine:
-* Tutorial: https://docs.godotengine.org/en/stable/getting_started/first_2d_game/index.html
-* Proyecto editable: https://github.com/JoseGarciaMoreno/Calamar
-* El juego: https://cyclopistudio.github.io/CyloPi-Studio-Web/desarrollo20M71/landing/calamar/juegazocalamar0.html
-
-## Proyecto juego para Murcia Game Jam 2022
-
-### Murcia Game Jam 2022: History of Fire
-* Mjam 2022: 
-* Proyecto editable: https://github.com/JoseGarciaMoreno/Mjam22 
-* El juego presentado: https://cyclopistudio.github.io/CyloPi-Studio-Web/desarrollo20M71/landing/calamar/juegazocalamar0.html
-
-
 ## Proyecto chatarrero de página: logo Chatarra Estudio
 
 Para empezar la propia página Web de Chatarra-Estudio se necesita un buen logo de Chatarra Estudio o mejor una buena identidad corporativa.
