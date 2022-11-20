@@ -1,3 +1,9 @@
+## Proyecto langing page cámara
+
+### Documentación para anuncio:
+* Langing page: https://josegarciamoreno.github.io/template_hmtl/landing2022/camara_positiva.html
+* Preparar documentación
+
 ## Proyecto plantilla básica 2D según tutorial
 
 ### Plantilla básica 2D de juego con Godot Engine:
